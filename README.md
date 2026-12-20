@@ -36,6 +36,7 @@
 - **Evernote**
 - **Simplenote**
 - [**Notion**](https://www.notion.so)
+- [**ReMynd**](https://remyndai.com)
 
 
 # Package Manager
